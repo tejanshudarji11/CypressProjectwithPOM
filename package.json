@@ -1,0 +1,32 @@
+{
+  "name": "cypress-cucumber-pom-framework",
+  "version": "1.0.0",
+  "description": "Cypress + Cucumber BDD Automation Framework with Page Object Model",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:headed": "cypress run --headed",
+    "cy:run:tags": "cypress run --tags",
+    "test": "cypress run",
+    "test:open": "cypress open --e2e"
+  },
+  "keywords": [
+    "cypress",
+    "cucumber",
+    "bdd",
+    "automation",
+    "pom"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^20.0.0",
+    "@cypress/browserify-preprocessor": "^3.0.2",
+    "cypress": "^13.6.0",
+    "multiple-cucumber-html-reporter": "^3.5.0"
+  },
+  "dependencies": {
+    "cypress-xpath": "^2.0.1"
+  }
+}
